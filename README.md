@@ -1,0 +1,1 @@
+# 3_elemanli_bir_dizinin_elemanlari_toplami
